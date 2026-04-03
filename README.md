@@ -1,4 +1,4 @@
-# 🤖 AI-Assisted Coding: The Complete Developer's Guide
+# 🤖 Getting Started with AI-Assisted Coding: Developer's Guide
 
 > *A comprehensive reference covering GitHub Copilot, Claude Code, Gemini CLI, CodeRabbit & OpenClaw — from fundamentals to advanced multi-tool workflows.*
 
